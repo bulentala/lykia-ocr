@@ -1,0 +1,28 @@
+{
+  "book_page": "3",
+  "char_count": 66,
+  "cite_key": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "date": "2026-12-11",
+  "dpi": 200,
+  "engine": "ocria-nano",
+  "files": {
+    "json": "json/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0003-s0003.json",
+    "md": "md/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0003-s0003.md",
+    "webp": "webp/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0003-s0003.webp"
+  },
+  "has_table": false,
+  "page_dimensions": {
+    "height": 760.3200073242188,
+    "width": 522
+  },
+  "page_offset": 0,
+  "pdf_page": 3,
+  "section_hint": "HORREA IMP. CAESARIS DIMVI TRAIANI PARTHICIEDIV NERVA",
+  "source_file": "Çevik - 2021 - Lykia Kitabı Arkeolojisi, Tarihi ve Kültürüyle Batı Antalya.pdf",
+  "source_id": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "text": "HORREA IMP. CAESARIS DIMVI TRAIANI PARTHICIEDIV NERVA\n\n.z>aJ,liihe",
+  "timestamp_utc": "2026-12-11T22:39:33Z",
+  "topics": [
+    "lykia"
+  ]
+}

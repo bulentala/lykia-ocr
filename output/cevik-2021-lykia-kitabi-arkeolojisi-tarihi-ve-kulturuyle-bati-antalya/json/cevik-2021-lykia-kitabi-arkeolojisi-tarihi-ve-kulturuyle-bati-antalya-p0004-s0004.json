@@ -1,0 +1,28 @@
+{
+  "book_page": "4",
+  "char_count": 92,
+  "cite_key": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "date": "2026-12-11",
+  "dpi": 200,
+  "engine": "ocria-nano",
+  "files": {
+    "json": "json/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0004-s0004.json",
+    "md": "md/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0004-s0004.md",
+    "webp": "webp/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0004-s0004.webp"
+  },
+  "has_table": false,
+  "page_dimensions": {
+    "height": 759.1199951171875,
+    "width": 545.52001953125
+  },
+  "page_offset": 0,
+  "pdf_page": 4,
+  "section_hint": "EROTISTRAIANI HADRIAN! AVGVSTI COS.IIL",
+  "source_file": "Çevik - 2021 - Lykia Kitabı Arkeolojisi, Tarihi ve Kültürüyle Batı Antalya.pdf",
+  "source_id": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "text": "EROTISTRAIANI HADRIAN! AVGVSTI COS.IIL\n\nANCIEN GRENIER A CACAMO.\nwie Callrry Pall Mall.1803.",
+  "timestamp_utc": "2026-12-11T22:39:36Z",
+  "topics": [
+    "lykia"
+  ]
+}

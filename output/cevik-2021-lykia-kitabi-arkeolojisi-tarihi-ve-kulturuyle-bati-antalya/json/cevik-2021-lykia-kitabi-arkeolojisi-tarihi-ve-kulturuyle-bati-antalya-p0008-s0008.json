@@ -1,0 +1,28 @@
+{
+  "book_page": "8",
+  "char_count": 107,
+  "cite_key": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "date": "2026-12-11",
+  "dpi": 200,
+  "engine": "ocria-nano",
+  "files": {
+    "json": "json/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0008-s0008.json",
+    "md": "md/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0008-s0008.md",
+    "webp": "webp/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0008-s0008.webp"
+  },
+  "has_table": false,
+  "page_dimensions": {
+    "height": 716.8800048828125,
+    "width": 478.3200073242187
+  },
+  "page_offset": 0,
+  "pdf_page": 8,
+  "section_hint": "LYKIA KITABI",
+  "source_file": "Çevik - 2021 - Lykia Kitabı Arkeolojisi, Tarihi ve Kültürüyle Batı Antalya.pdf",
+  "source_id": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "text": "LYKIA KITABI\nArkeolojisi, Tarihi ve Kültürüyle Batı Antalya\n\nN ev zat Çevik\n\nTÜRK TARİH KURUMU\nANKARA+ 2023",
+  "timestamp_utc": "2026-12-11T22:39:39Z",
+  "topics": [
+    "lykia"
+  ]
+}

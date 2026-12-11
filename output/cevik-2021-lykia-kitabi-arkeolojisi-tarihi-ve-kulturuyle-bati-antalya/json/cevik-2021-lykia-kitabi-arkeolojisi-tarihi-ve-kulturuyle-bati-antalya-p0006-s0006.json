@@ -1,0 +1,28 @@
+{
+  "book_page": "6",
+  "char_count": 251,
+  "cite_key": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "date": "2026-12-11",
+  "dpi": 200,
+  "engine": "ocria-nano",
+  "files": {
+    "json": "json/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0006-s0006.json",
+    "md": "md/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0006-s0006.md",
+    "webp": "webp/cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya-p0006-s0006.webp"
+  },
+  "has_table": false,
+  "page_dimensions": {
+    "height": 716.8800048828125,
+    "width": 478.3200073242187
+  },
+  "page_offset": 0,
+  "pdf_page": 6,
+  "section_hint": "Bu işler hep onlara ait zamanlardan çalınarak yapıldı.",
+  "source_file": "Çevik - 2021 - Lykia Kitabı Arkeolojisi, Tarihi ve Kültürüyle Batı Antalya.pdf",
+  "source_id": "cevik-2021-lykia-kitabi-arkeolojisi-tarihi-ve-kulturuyle-bati-antalya",
+  "text": "Bu işler hep onlara ait zamanlardan çalınarak yapıldı.\nBu işler, hep onlara duyduğum aşkla,\nonlardan aldığım huzur ve keyifle yapıldı:\nSevgili eşi m Sevilay'a ve oğullarım Ozan ve Hazar'a ...\n\nLYKIAKITABI\nArkeolojisi, Tarihi ve Kültürüyle Batı Antalya",
+  "timestamp_utc": "2026-12-11T22:39:37Z",
+  "topics": [
+    "lykia"
+  ]
+}
