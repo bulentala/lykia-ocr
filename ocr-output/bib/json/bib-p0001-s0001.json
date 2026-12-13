@@ -1,0 +1,29 @@
+{
+  "cite_key": "bib",
+  "source_id": "bib",
+  "source_file": "bib.pdf",
+  "pdf_page": 1,
+  "book_page": "1",
+  "page_offset": 0,
+  "dpi": 200,
+  "topics": [
+    "lykia",
+    "strabon"
+  ],
+  "section_hint": "LYKİA KİTABI",
+  "has_table": false,
+  "char_count": 101,
+  "page_dimensions": {
+    "width": 595,
+    "height": 842
+  },
+  "files": {
+    "md": "md/bib-p0001-s0001.md",
+    "json": "json/bib-p0001-s0001.json",
+    "webp": "webp/bib-p0001-s0001.webp"
+  },
+  "date": "2026-12-11",
+  "timestamp_utc": "2026-12-11T23:16:21Z",
+  "engine": "ocria-nano",
+  "text": "LYKİA KİTABI\nArkeolojisi, Tarihi ve Kültürüyle Batı Antalya\nNevzat Çevik\n\nTÜRK TARİH KURUMU\n\n2. Baskı"
+}

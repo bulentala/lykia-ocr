@@ -1,0 +1,29 @@
+{
+  "cite_key": "bib",
+  "source_id": "bib",
+  "source_file": "bib.pdf",
+  "pdf_page": 8,
+  "book_page": "8",
+  "page_offset": 0,
+  "dpi": 200,
+  "topics": [
+    "lykia",
+    "strabon"
+  ],
+  "section_hint": "LYKIA KITABI",
+  "has_table": false,
+  "char_count": 107,
+  "page_dimensions": {
+    "width": 595,
+    "height": 842
+  },
+  "files": {
+    "md": "md/bib-p0008-s0008.md",
+    "json": "json/bib-p0008-s0008.json",
+    "webp": "webp/bib-p0008-s0008.webp"
+  },
+  "date": "2026-12-11",
+  "timestamp_utc": "2026-12-11T23:16:29Z",
+  "engine": "ocria-nano",
+  "text": "LYKIA KITABI\nArkeolojisi, Tarihi ve Kültürüyle Batı Antalya\n\nN ev zat Çevik\n\nTÜRK TARİH KURUMU\nANKARA+ 2023"
+}

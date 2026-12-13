@@ -1,0 +1,29 @@
+{
+  "cite_key": "bib",
+  "source_id": "bib",
+  "source_file": "bib.pdf",
+  "pdf_page": 3,
+  "book_page": "3",
+  "page_offset": 0,
+  "dpi": 200,
+  "topics": [
+    "lykia",
+    "strabon"
+  ],
+  "section_hint": "HORREA IMP. CAESARIS DIMI TRAIANI PARTHICIEDIVI NERVA",
+  "has_table": false,
+  "char_count": 53,
+  "page_dimensions": {
+    "width": 595,
+    "height": 842
+  },
+  "files": {
+    "md": "md/bib-p0003-s0003.md",
+    "json": "json/bib-p0003-s0003.json",
+    "webp": "webp/bib-p0003-s0003.webp"
+  },
+  "date": "2026-12-11",
+  "timestamp_utc": "2026-12-11T23:16:26Z",
+  "engine": "ocria-nano",
+  "text": "HORREA IMP. CAESARIS DIMI TRAIANI PARTHICIEDIVI NERVA"
+}

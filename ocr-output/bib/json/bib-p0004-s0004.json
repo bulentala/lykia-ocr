@@ -1,0 +1,29 @@
+{
+  "cite_key": "bib",
+  "source_id": "bib",
+  "source_file": "bib.pdf",
+  "pdf_page": 4,
+  "book_page": "4",
+  "page_offset": 0,
+  "dpi": 200,
+  "topics": [
+    "lykia",
+    "strabon"
+  ],
+  "section_hint": "OTS TRAIAN HADRIAN AVGVST",
+  "has_table": false,
+  "char_count": 73,
+  "page_dimensions": {
+    "width": 595,
+    "height": 842
+  },
+  "files": {
+    "md": "md/bib-p0004-s0004.md",
+    "json": "json/bib-p0004-s0004.json",
+    "webp": "webp/bib-p0004-s0004.webp"
+  },
+  "date": "2026-12-11",
+  "timestamp_utc": "2026-12-11T23:16:28Z",
+  "engine": "ocria-nano",
+  "text": "OTS TRAIAN HADRIAN AVGVST\n\nANCIEN GRENIER A CACAMO.\nCaltylall Mall. 1803."
+}
